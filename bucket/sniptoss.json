@@ -1,12 +1,12 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "description": "Annotate AI-generated images and videos, then hand the notes back to your coding agent.",
   "homepage": "https://github.com/Moy339339/SnipToss",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Moy339339/SnipToss/releases/download/v1.8.2/SnipToss-1.8.2-win-x64-portable.zip",
-      "hash": "230adfa137328db1292c9d5c71180629308c27ac87a2a58de40ba56d77722ed5",
+      "url": "https://github.com/Moy339339/SnipToss/releases/download/v1.8.3/SnipToss-1.8.3-win-x64-portable.zip",
+      "hash": "038987e9d1fae908ca07761b705064fc7cf50173e629aa84bb9b0c6d07f0328d",
       "extract_dir": "SnipToss"
     }
   },
